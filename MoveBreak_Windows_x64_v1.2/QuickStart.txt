@@ -1,0 +1,21 @@
+﻿MoveBreak 1.2.0   |   Windows 10 / 11 x64   |   English · 简体中文
+
+English
+
+1. Extract this archive to a permanent folder and open MoveBreak.exe. To upgrade from v1.1, first choose 退出程序 in the old version, then replace MoveBreak.exe in the same folder.
+2. Switch languages with the EN or 中文 button in the top-right corner or from the tray menu. MoveBreak remembers your choice.
+3. Turn on “Start at sign-in” once if you want the timer to start in the Windows tray at sign-in. Closing the window leaves the app in the tray. Choose “Exit” to stop it. Turn off “Start at sign-in” before moving or deleting the file.
+4. The default cycle is 40 minutes sitting, 15 standing and 5 stepping in place. Use Settings to change the durations or test a reminder. Snooze extends the previous activity by five minutes.
+5. Smart timer pauses after 5 minutes without input. Choose 3, 5, 10 or 15 minutes in Settings. When you return after 20 minutes away, a new sitting cycle begins. A manual pause remains in effect until you resume.
+
+MoveBreak runs offline. It uses elapsed time since your last input and does not log keystrokes, screenshots or activity history. It cannot detect your posture. If you read for long stretches, try continuous timing by turning off Smart timer. Settings are saved in %APPDATA%\MoveBreak\settings.json. This release is unsigned.
+
+简体中文
+
+1. 解压到准备长期保留的文件夹，双击 MoveBreak.exe。若从 v1.1 升级，请先在旧版中点“退出程序”，然后在原文件夹中替换 MoveBreak.exe。
+2. 点主界面或设置页右上角的 EN / 中文 即可切换语言，也可通过托盘菜单切换。程序会记住你的选择。
+3. 如需登录 Windows 后自动在托盘运行，打开一次“登录自启”即可。关闭窗口会保留后台计时，点“退出程序”可结束运行。移动或删除文件前请先关闭“登录自启”。
+4. 默认循环为坐着办公 40 分钟、站立办公 15 分钟、原地踏步 5 分钟。在“设置”中可以修改时长和测试提醒。点“5 分钟后再提醒”可以将上一项延长 5 分钟。
+5. 智能计时默认在无操作 5 分钟后暂停。可在“设置”中选择 3、5、10 或 15 分钟。离开满 20 分钟，回来后从坐姿开始新一轮计时。手动暂停后需要手动恢复。
+
+程序离线运行，根据距上次输入的时长判断是否在使用电脑，不记录输入内容、屏幕画面或活动历史。程序无法识别真实姿势。长时间阅读时可关闭“智能计时”，改为连续计时。设置保存在 %APPDATA%\MoveBreak\settings.json。本版本未进行数字签名。
